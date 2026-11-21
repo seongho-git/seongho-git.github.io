@@ -6,7 +6,7 @@ export const personalInfo = {
   // Small uppercase label above the name.
   headline: "Compiler Engineer",
   researchInterestsLine:
-    "Research Interests: Compiler Optimization for Homomorphic Encryption and Deep Learning",
+    "Research Interests: Compiler Optimization for AI Inference and Privacy-Preserving Machine Learning",
   department: "School of Electrical and Electronic Engineering",
   university: "Yonsei University",
   universityUrl: "https://ee.yonsei.ac.kr/ee/",
@@ -21,7 +21,7 @@ export const personalInfo = {
   orcid: "https://orcid.org/0009-0008-9306-9301",
   cv: "/seongho-cv.pdf",
   about: [
-    "I am a Ph.D. candidate in the School of Electrical and Electronic Engineering at Yonsei University, advised by Prof. Hanjun Kim at the Compiler Research Laboratory (CoreLab). I work on compiler optimization for fully homomorphic encryption (FHE) and deep learning.",
+    "I am a Ph.D. candidate at Yonsei University working on compilers and systems, advised by Prof. Hanjun Kim at the Compiler Research Laboratory (CoreLab). I build MLIR-based compilers that optimize AI inference, including LLMs and privacy-preserving machine learning (PPML), on heterogeneous hardware. I am the lead maintainer of the open-source Hecate compiler.",
   ],
 }
 
@@ -35,27 +35,13 @@ export type Publication = {
   venue?: string
   date?: string
   location?: string
-  // Rendered on its own line in bold red.
+  // Rendered in bold red after the date, on the venue line.
   note?: string
   // The first link is attached to the title; the rest are shown as separate [Label] links.
   links: PublicationLink[]
 }
 
 export const publications: { category: string; items: Publication[] }[] = [
-  {
-    category: "Preprints",
-    items: [
-      {
-        title: "Ciphertext- and Polynomial-Level Optimization for Fully Homomorphic Encryption",
-        authors:
-          "Seongho Kim, Heelim Choi, Jaemin Kim, Seonyoung Cheon, Dongkwan Kim, Jaeho Lee, Hoyun Youm, Dongyoon Lee, Hanjun Kim, and Yongwoo Lee",
-        venueShort: "arXiv",
-        venue: "arXiv:2607.15750",
-        date: "July 2026",
-        links: [{ label: "arXiv", url: "https://arxiv.org/abs/2607.15750" }],
-      },
-    ],
-  },
   {
     category: "Refereed Conference Papers",
     items: [
@@ -74,6 +60,19 @@ export const publications: { category: string; items: Publication[] }[] = [
   {
     category: "Refereed Journal Articles",
     items: [
+      {
+        title: "Ciphertext- and Polynomial-Level Optimization for Fully Homomorphic Encryption",
+        authors:
+          "Seongho Kim, Heelim Choi, Jaemin Kim, Seonyoung Cheon, Dongkwan Kim, Jaeho Lee, Hoyun Youm, Dongyoon Lee, Hanjun Kim, and Yongwoo Lee",
+        venueShort: "IEEE CAL",
+        venue: "IEEE Computer Architecture Letters",
+        date: "October 2026",
+        links: [
+          { label: "DOI", url: "https://doi.org/10.1109/LCA.2026.3746239" },
+          { label: "arXiv", url: "https://arxiv.org/abs/2607.15750" },
+          { label: "Code", url: "https://github.com/corelab-src/hecate-compiler/tree/recifhe-cal26" },
+        ],
+      },
       {
         title: "Survey and Evaluation of Converging Architecture in LLMs Based on Footsteps of Operations",
         authors: "Seongho Kim, Jihyun Moon, Juntaek Oh, Insu Choi, and Joon-Sung Yang",
@@ -112,8 +111,8 @@ export const publications: { category: string; items: Publication[] }[] = [
     items: [
       {
         title:
-          "Apparatus and Method for Range Analysis-Based Bootstrapping Placement in Fully Homomorphic Encryption (KR Patent App. 10-2026-0024507)",
-        authors: "Hanjun Kim, Hoyun Youm, Seonyoung Cheon, Dongkwan Kim, Sungwoo Yun, Chan Lee, Seongho Kim, Yongwoo Lee",
+          "Electronic Apparatus for Controlling Placement of Bootstrapping Operations in Fully Homomorphic Encryption Based on Range Analysis, and Method Thereof (KR Patent App. 10-2026-0024507)",
+        authors: "Hanjun Kim, Hoyun Youm, Seonyoung Cheon, Dongkwan Kim, Sungwoo Yun, Chan Lee, Seongho Kim, and Yongwoo Lee",
         links: [],
       },
     ],
@@ -128,15 +127,15 @@ export const education = [
     location: "Seoul, Republic of Korea",
     details: [
       "Compiler Research Laboratory (CoreLab), advised by Prof. Hanjun Kim",
-      "Full scholarship",
+      "GPA: 4.27 / 4.3, Merit Scholarship (full tuition)",
     ],
   },
   {
-    degree: "B.S. in Electrical and Electronic Engineering",
+    degree: "B.Eng. in Electrical and Electronic Engineering",
     school: "Yonsei University",
     period: "Mar 2019 – Feb 2025",
     location: "Seoul, Republic of Korea",
-    details: ["Yonsei University Semiconductor Specialist Track"],
+    details: ["GPA: 3.72 / 4.3, Semiconductor Specialist Track"],
   },
 ]
 
@@ -145,23 +144,13 @@ export const experience = [
     title: "Research Assistant",
     organization: "Compiler Research Laboratory (CoreLab), Yonsei University",
     advisor: "Prof. Hanjun Kim",
-    period: "Mar 2025 – Present",
+    period: "Jun 2024 – Present",
     link: "https://corelab.yonsei.ac.kr/",
     bullets: [
-      "Developed Recifhe, a multi-level compiler that performs ciphertext- and polynomial-level optimization for fully homomorphic encryption (arXiv 2026)",
-      "Designed a tensor abstraction that enables explicit ciphertext layout optimization for RNS-CKKS homomorphic encryption (CGO 2026 SRC)",
-      "Co-developed a compiler-runtime cooperative verification framework for LLM-based code optimization (CGO 2026)",
-      "Designed a multiplication algorithm for fully homomorphic encryption",
-    ],
-  },
-  {
-    title: "Undergraduate Research Assistant",
-    organization: "Compiler Research Laboratory (CoreLab), Yonsei University",
-    advisor: "Prof. Hanjun Kim",
-    period: "Jun 2024 – Feb 2025",
-    link: "https://corelab.yonsei.ac.kr/",
-    bullets: [
-      "Profiled kernel-level execution patterns of privacy-preserving machine learning workloads",
+      "Designed an MLIR-based compiler that optimizes AI inference on heterogeneous hardware",
+      "Built a compiler that optimizes PPML at multiple IR levels, eliminating redundancy (IEEE CAL 2026)",
+      "Proposed a sparsity-aware matrix-vector algorithm and tensor abstraction for PPML (CGO 2026 SRC)",
+      "Proposed static, symbolic, and runtime verification of LLM-vectorized loops in LLVM (CGO 2026)",
     ],
   },
   {
@@ -171,7 +160,7 @@ export const experience = [
     period: "Mar 2024 – Jun 2024",
     link: "https://doi.org/10.1109/OJCS.2025.3587005",
     bullets: [
-      "Analyzed inference bottlenecks across LLM architectures through systematic kernel profiling (OJCS 2025)",
+      "Profiled Gemma and Llama GPU kernels with TensorRT-LLM and Nsight Systems (IEEE OJCS 2025)",
     ],
   },
   {
@@ -180,7 +169,7 @@ export const experience = [
     advisor: "Prof. Jung Ho Ahn",
     period: "Dec 2023 – Feb 2024",
     bullets: [
-      "Analyzed the architecture of Llama 2 7B and identified optimization opportunities for inference acceleration",
+      "Analyzed Llama 2 7B inference at the model-architecture and GPU-kernel levels",
     ],
   },
   {
@@ -191,7 +180,7 @@ export const experience = [
     bullets: ["Designed a pulse generator for an ultra-wideband (UWB) transmitter"],
   },
   {
-    title: "Information Systems Officer (Mandatory Military Service)",
+    title: "Information Systems Specialist (Mandatory Military Service)",
     organization: "Headquarters, Republic of Korea Air Force",
     period: "Oct 2020 – Jul 2022",
     bullets: [],
@@ -200,36 +189,35 @@ export const experience = [
 
 export const projects = [
   {
-    title: "HECATE Compiler",
-    period: "2025 – Present",
-    affiliation: "Maintainer, open-source project · Compiler Research Laboratory (CoreLab), Yonsei University",
+    title: "Hecate Compiler",
+    period: "Mar 2025 – Present",
+    affiliation: "Lead Maintainer, open-source project · Compiler Research Laboratory (CoreLab), Yonsei University",
     link: "https://github.com/corelab-src/hecate-compiler",
     linkLabel: "GitHub",
     bullets: [
-      "MLIR-based compiler for privacy-preserving machine learning on RNS-CKKS FHE",
-      "Python frontend, compiler transformations, and CPU, GPU, and accelerator backends",
+      "Maintain hecate-compiler (with elasm and dacapo, 77 GitHub stars), an MLIR-based compiler for privacy-preserving computation, including PPML and LLM inference",
+      "Develop its tracing-based Python frontend, MLIR passes, and CPU, GPU, and accelerator backends",
     ],
   },
   {
-    title: "Edge LLM Inference Acceleration",
+    title: "Memory-Aware Dynamic Batching for Edge LLM Inference",
     period: "Jul 2024 – Oct 2024",
-    affiliation: "SAIT Samsung Computer Engineering Challenge 2024 · Compiler Research Laboratory (CoreLab), Yonsei University",
-    link: "https://github.com/seongho-git/continuous_batching_optimization",
+    affiliation: "Samsung Computer Engineering Challenge 2024 (SAIT) · Compiler Research Laboratory (CoreLab), Yonsei University",
+    link: "https://github.com/seongho-git/dynamic_batching_optimization",
     linkLabel: "GitHub",
     bullets: [
-      "Dynamic batching optimization framework for Microsoft Phi-3 on NVIDIA Jetson Orin (32 GB)",
-      "Ranked 7th of 47 teams",
-      "Architectural insights from the LLM bottleneck analysis (IEEE OJCS 2025)",
+      "Implemented dynamic batching for Phi-3-medium inference on Jetson Orin and placed 7th of 47 teams",
+      "Sized batches from analytical memory estimates and live usage to avoid out-of-memory errors",
     ],
   },
   {
-    title: "Small Language Model Inference Acceleration",
+    title: "LLM Inference Profiling with TensorRT-LLM",
     period: "Feb 2024 – Jun 2024",
     affiliation: "Backdrop Build V3 and V4, Backdrop Labs · Invited Project Builder",
     link: "https://github.com/seongho-git/lab_TensorRT-LLM",
     linkLabel: "GitHub",
     bullets: [
-      "Inference acceleration of Gemma 2B (Google DeepMind) with TensorRT-LLM",
+      "Built TensorRT-LLM engines for Gemma 2B/7B, Llama 2 7B, and Llama 3 8B and profiled their GPU kernels across batch sizes and sequence lengths",
     ],
   },
 ]
