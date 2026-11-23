@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-17T17:11:26.730Z",
+  "generatedAt": "2026-11-23T07:02:29.199Z",
   "sources": {
     "heelim": {
       "url": "https://profile.heelim.com/",
-      "lastUpdated": "November 16, 2026"
+      "lastUpdated": "November 23, 2026"
     },
     "ccfDeadlines": "https://github.com/ccfddl/ccf-deadlines",
     "tiers": "https://gist.github.com/Pusnow/6eb933355b5cb8d31ef1abcb3c3e1206"
@@ -3639,11 +3639,11 @@
           "cycles": [
             {
               "name": null,
-              "deadline": "2026-12-12",
-              "abstractDeadline": null,
-              "notification": null,
-              "estimated": true,
-              "verified": false,
+              "deadline": "2027-01-13",
+              "abstractDeadline": "2027-01-06",
+              "notification": "2027-04-18",
+              "estimated": false,
+              "verified": true,
               "timezone": null,
               "deadlineTime": null
             }
@@ -4976,7 +4976,7 @@
         "postech": "최우수"
       },
       "dblp": "conf/sp",
-      "url": "https://sp2027.ieee-security.org/",
+      "url": "https://www.ieee-security.org/TC/SP-Index.html",
       "editions": [
         {
           "year": 2025,
@@ -5072,6 +5072,39 @@
               "deadlineTime": "23:59",
               "timezone": "AoE",
               "deadlineAt": "2026-11-18T11:59:59.000Z"
+            }
+          ]
+        },
+        {
+          "year": 2028,
+          "dateText": null,
+          "startDate": "2028-05-17",
+          "endDate": "2028-05-20",
+          "approximateDate": false,
+          "location": null,
+          "url": "https://www.ieee-security.org/TC/SP-Index.html",
+          "cycles": [
+            {
+              "name": "Cycle 1",
+              "abstractDeadline": "2027-06-04",
+              "deadline": "2027-06-11",
+              "notification": "2027-09-11",
+              "estimated": true,
+              "verified": false,
+              "deadlineTime": "23:59",
+              "timezone": "AoE",
+              "deadlineAt": "2027-06-12T11:59:59.000Z"
+            },
+            {
+              "name": "Cycle 2",
+              "abstractDeadline": "2027-11-10",
+              "deadline": "2027-11-17",
+              "notification": "2028-03-05",
+              "estimated": true,
+              "verified": false,
+              "deadlineTime": "23:59",
+              "timezone": "AoE",
+              "deadlineAt": "2027-11-18T11:59:59.000Z"
             }
           ]
         }
@@ -10356,7 +10389,7 @@
         "postech": "최우수"
       },
       "dblp": "conf/dac",
-      "url": "https://dac.com/2027",
+      "url": "https://www.dac.com/",
       "editions": [
         {
           "year": 2026,
@@ -10399,6 +10432,28 @@
               "deadlineTime": "17:00",
               "timezone": "PT",
               "deadlineAt": "2026-11-19T01:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "year": 2028,
+          "dateText": null,
+          "startDate": "2028-07-11",
+          "endDate": "2028-07-14",
+          "approximateDate": false,
+          "location": null,
+          "url": "https://www.dac.com/",
+          "cycles": [
+            {
+              "name": null,
+              "abstractDeadline": "2027-11-11",
+              "deadline": "2027-11-18",
+              "notification": "2028-03-08",
+              "estimated": true,
+              "verified": false,
+              "deadlineTime": "17:00",
+              "timezone": "PT",
+              "deadlineAt": "2027-11-19T01:00:00.000Z"
             }
           ]
         }
@@ -10830,11 +10885,11 @@
         },
         {
           "year": 2027,
-          "dateText": "October 4-9, 2027",
-          "startDate": "2027-10-04",
-          "endDate": "2027-10-09",
+          "dateText": "October 10-15, 2027",
+          "startDate": "2027-10-10",
+          "endDate": "2027-10-15",
           "approximateDate": false,
-          "location": null,
+          "location": "Long Beach, CA, USA",
           "url": "https://esweek.org/emsoft/",
           "cycles": [
             {
