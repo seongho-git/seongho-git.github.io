@@ -19,6 +19,10 @@ const config = {
       },
     },
     extend: {
+      // Default page width (header, footer, home, conferences). 68rem fits each Experience bullet on one line.
+      maxWidth: {
+        page: "68rem",
+      },
       fontFamily: {
         sans: ["var(--font-sans)", "system-ui", "-apple-system", "sans-serif"],
       },

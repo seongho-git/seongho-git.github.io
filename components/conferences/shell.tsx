@@ -41,7 +41,7 @@ export function ConferencesShell({ children, filters, onToggleCategory, onTier, 
   return (
     <div className="min-h-screen bg-background text-foreground">
       <SiteHeader />
-      <main className={`mx-auto px-4 py-10 sm:px-6 lg:px-8 ${wide ? "max-w-7xl" : "max-w-5xl"}`}>
+      <main className={`mx-auto px-4 py-10 sm:px-6 lg:px-8 ${wide ? "max-w-7xl" : "max-w-page"}`}>
         <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <h1 className="text-2xl font-semibold tracking-tight">Conferences</h1>

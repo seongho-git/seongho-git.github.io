@@ -24,7 +24,7 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-background/90 backdrop-blur supports-[backdrop-filter]:bg-background/75">
-      <div className="mx-auto flex h-14 max-w-5xl items-center justify-between px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-14 max-w-page items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link href="/" className="text-base font-semibold tracking-tight text-foreground hover:text-primary transition-colors">
           {personalInfo.name}
         </Link>
@@ -60,7 +60,7 @@ export function SiteHeader() {
 
       {open && (
         <nav className="md:hidden border-t border-border bg-background" aria-label="Mobile">
-          <div className="mx-auto flex max-w-5xl flex-col px-4 py-3 sm:px-6">
+          <div className="mx-auto flex max-w-page flex-col px-4 py-3 sm:px-6">
             {navItems.map((item) => (
               <Link
                 key={item.label}
