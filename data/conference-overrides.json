@@ -2918,9 +2918,9 @@
         "approximateDate": false
       },
       "2027": {
-        "dateText": "June 20-25, 2027",
+        "dateText": "June 20-24, 2027",
         "startDate": "2027-06-20",
-        "endDate": "2027-06-25",
+        "endDate": "2027-06-24",
         "location": "Seattle, WA, USA",
         "url": "https://cvpr.thecvf.com/Conferences/2027",
         "approximateDate": false,
@@ -2962,5 +2962,44 @@
       "2028": {"location":null}
     },
     "sponsor": {"group":"Other","label":"ECVA","names":"ECVA (European Computer Vision Association)"}
+  },
+  "ACL": {
+    "homepage": "https://www.aclweb.org/",
+    "editions": {
+      "2025": {
+        "dateText": "July 27 - August 1, 2025",
+        "startDate": "2025-07-27",
+        "endDate": "2025-08-01",
+        "location": "Vienna, Austria",
+        "url": "https://2025.aclweb.org/",
+        "approximateDate": false,
+        "cycles": [
+          {"name":"ARR February","abstractDeadline":null,"deadline":"2025-02-15","notification":"2025-05-15","estimated":false,"verified":true,"deadlineTime":"23:59","timezone":"AoE"}
+        ]
+      },
+      "2026": {
+        "dateText": "July 2-7, 2026",
+        "startDate": "2026-07-02",
+        "endDate": "2026-07-07",
+        "location": "San Diego, CA, USA",
+        "url": "https://2026.aclweb.org/",
+        "approximateDate": false,
+        "cycles": [
+          {"name":"ARR January","abstractDeadline":null,"deadline":"2026-01-05","notification":"2026-04-04","estimated":false,"verified":true,"deadlineTime":"23:59","timezone":"AoE"}
+        ]
+      },
+      "2027": {
+        "dateText": "August 17-22, 2027",
+        "startDate": "2027-08-17",
+        "endDate": "2027-08-22",
+        "location": "Kyoto, Japan",
+        "url": "https://2027.aclweb.org/",
+        "approximateDate": false,
+        "cycles": [
+          {"name":"ARR January","abstractDeadline":null,"deadline":"2027-01-04","notification":null,"estimated":false,"verified":true,"deadlineTime":"23:59","timezone":"AoE"}
+        ]
+      }
+    },
+    "sponsor": {"group":"Other","label":"ACL","names":"Association for Computational Linguistics (ACL)"}
   }
 }

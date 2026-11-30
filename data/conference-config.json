@@ -83,7 +83,9 @@
     { "name": "ICDE", "path": "DB/icde.yml" },
 
     { "name": "FSE", "path": "SE/fse.yml", "fullName": "ACM International Conference on the Foundations of Software Engineering (FSE)" },
-    { "name": "ISSTA", "path": "SE/issta.yml" }
+    { "name": "ISSTA", "path": "SE/issta.yml" },
+
+    { "name": "ACL", "path": "AI/acl.yml", "fullName": "Annual Meeting of the Association for Computational Linguistics (ACL)", "domains": ["Natural Language Processing", "Machine Learning", "AI"] }
   ],
   "categories": [
     { "name": "Compilers", "sortBy": "rank", "venues": ["CGO", "CC", "LCTES", "ISMM"] },
@@ -96,6 +98,7 @@
     { "name": "Design Automation and Embedded Systems", "venues": ["DAC", "ICCAD", "DATE", "ASP-DAC", "CODES+ISSS", "EMSOFT", "RTSS", "RTAS", "ECRTS"] },
     { "name": "Data Management and Web", "venues": ["SIGMOD", "VLDB", "ICDE", "WWW", "KDD"] },
     { "name": "Software Engineering", "venues": ["ICSE", "FSE", "ASE", "ISSTA"] },
-    { "name": "Machine Learning and Computer Vision", "venues": ["NeurIPS", "ICML", "ICLR", "AAAI", "CVPR", "ICCV", "ECCV"] }
+    { "name": "Machine Learning and NLP", "venues": ["NeurIPS", "ICML", "ICLR", "AAAI", "ACL"] },
+    { "name": "Computer Vision", "venues": ["CVPR", "ICCV", "ECCV"] }
   ]
 }

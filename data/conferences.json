@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T07:37:43.602Z",
+  "generatedAt": "2026-11-30T14:31:32.807Z",
   "sources": {
     "heelim": {
       "url": "https://profile.heelim.com/",
@@ -19,7 +19,8 @@
     "Design Automation and Embedded Systems",
     "Data Management and Web",
     "Software Engineering",
-    "Machine Learning and Computer Vision"
+    "Machine Learning and NLP",
+    "Computer Vision"
   ],
   "venues": [
     {
@@ -12261,7 +12262,7 @@
       "id": "neurips",
       "name": "NeurIPS",
       "fullName": "Conference on Neural Information Processing Systems (NeurIPS)",
-      "category": "Machine Learning and Computer Vision",
+      "category": "Machine Learning and NLP",
       "domains": [
         "Machine Learning",
         "Deep Learning",
@@ -12359,7 +12360,7 @@
       "id": "icml",
       "name": "ICML",
       "fullName": "International Conference on Machine Learning (ICML)",
-      "category": "Machine Learning and Computer Vision",
+      "category": "Machine Learning and NLP",
       "domains": [
         "Machine Learning",
         "Deep Learning"
@@ -12455,7 +12456,7 @@
       "id": "iclr",
       "name": "ICLR",
       "fullName": "International Conference on Learning Representations (ICLR)",
-      "category": "Machine Learning and Computer Vision",
+      "category": "Machine Learning and NLP",
       "domains": [
         "Machine Learning",
         "Deep Learning"
@@ -12575,7 +12576,7 @@
       "id": "aaai",
       "name": "AAAI",
       "fullName": "AAAI Conference on Artificial Intelligence (AAAI)",
-      "category": "Machine Learning and Computer Vision",
+      "category": "Machine Learning and NLP",
       "domains": [
         "Machine Learning",
         "Deep Learning",
@@ -12654,10 +12655,107 @@
       "sortKey": 10003
     },
     {
+      "id": "acl",
+      "name": "ACL",
+      "fullName": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "category": "Machine Learning and NLP",
+      "domains": [
+        "Natural Language Processing",
+        "Machine Learning",
+        "AI"
+      ],
+      "keywords": [],
+      "kiise": "최우수",
+      "bk21plus": 4,
+      "lists": {
+        "kaist": true,
+        "snu": true,
+        "postech": "최우수"
+      },
+      "dblp": "conf/acl",
+      "url": "https://2027.aclweb.org/",
+      "editions": [
+        {
+          "year": 2025,
+          "dateText": "July 27 - August 1, 2025",
+          "startDate": "2025-07-27",
+          "endDate": "2025-08-01",
+          "approximateDate": false,
+          "location": "Vienna, Austria",
+          "url": "https://2025.aclweb.org/",
+          "cycles": [
+            {
+              "name": "ARR February",
+              "abstractDeadline": null,
+              "deadline": "2025-02-15",
+              "notification": "2025-05-15",
+              "estimated": false,
+              "verified": true,
+              "deadlineTime": "23:59",
+              "timezone": "AoE",
+              "deadlineAt": "2025-02-16T11:59:59.000Z"
+            }
+          ]
+        },
+        {
+          "year": 2026,
+          "dateText": "July 2-7, 2026",
+          "startDate": "2026-07-02",
+          "endDate": "2026-07-07",
+          "approximateDate": false,
+          "location": "San Diego, CA, USA",
+          "url": "https://2026.aclweb.org/",
+          "cycles": [
+            {
+              "name": "ARR January",
+              "abstractDeadline": null,
+              "deadline": "2026-01-05",
+              "notification": "2026-04-04",
+              "estimated": false,
+              "verified": true,
+              "deadlineTime": "23:59",
+              "timezone": "AoE",
+              "deadlineAt": "2026-01-06T11:59:59.000Z"
+            }
+          ]
+        },
+        {
+          "year": 2027,
+          "dateText": "August 17-22, 2027",
+          "startDate": "2027-08-17",
+          "endDate": "2027-08-22",
+          "approximateDate": false,
+          "location": "Kyoto, Japan",
+          "url": "https://2027.aclweb.org/",
+          "cycles": [
+            {
+              "name": "ARR January",
+              "abstractDeadline": null,
+              "deadline": "2027-01-04",
+              "notification": null,
+              "estimated": false,
+              "verified": true,
+              "deadlineTime": "23:59",
+              "timezone": "AoE",
+              "deadlineAt": "2027-01-05T11:59:59.000Z"
+            }
+          ]
+        }
+      ],
+      "source": "ccf-deadlines",
+      "homepage": "https://www.aclweb.org/",
+      "sponsor": {
+        "group": "Other",
+        "label": "ACL",
+        "names": "Association for Computational Linguistics (ACL)"
+      },
+      "sortKey": 10004
+    },
+    {
       "id": "cvpr",
       "name": "CVPR",
       "fullName": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
-      "category": "Machine Learning and Computer Vision",
+      "category": "Computer Vision",
       "domains": [
         "Computer Vision",
         "Machine Learning",
@@ -12742,9 +12840,9 @@
         },
         {
           "year": 2027,
-          "dateText": "June 20-25, 2027",
+          "dateText": "June 20-24, 2027",
           "startDate": "2027-06-20",
-          "endDate": "2027-06-25",
+          "endDate": "2027-06-24",
           "approximateDate": false,
           "location": "Seattle, WA, USA",
           "url": "https://cvpr.thecvf.com/Conferences/2027",
@@ -12766,7 +12864,7 @@
           "year": 2028,
           "dateText": null,
           "startDate": "2028-06-20",
-          "endDate": "2028-06-25",
+          "endDate": "2028-06-24",
           "approximateDate": false,
           "location": null,
           "url": "https://cvpr.thecvf.com/",
@@ -12791,13 +12889,13 @@
         "group": "IEEE",
         "names": "IEEE Computer Society (TCPAMI), Computer Vision Foundation (CVF)"
       },
-      "sortKey": 10004
+      "sortKey": 11000
     },
     {
       "id": "iccv",
       "name": "ICCV",
       "fullName": "IEEE/CVF International Conference on Computer Vision (ICCV)",
-      "category": "Machine Learning and Computer Vision",
+      "category": "Computer Vision",
       "domains": [
         "Computer Vision",
         "Machine Learning",
@@ -12886,13 +12984,13 @@
         "group": "IEEE",
         "names": "IEEE Computer Society (TCPAMI), Computer Vision Foundation (CVF)"
       },
-      "sortKey": 10005
+      "sortKey": 11001
     },
     {
       "id": "eccv",
       "name": "ECCV",
       "fullName": "European Conference on Computer Vision (ECCV)",
-      "category": "Machine Learning and Computer Vision",
+      "category": "Computer Vision",
       "domains": [
         "Computer Vision",
         "Machine Learning",
@@ -12983,7 +13081,7 @@
         "label": "ECVA",
         "names": "ECVA (European Computer Vision Association)"
       },
-      "sortKey": 10006
+      "sortKey": 11002
     }
   ]
 }
