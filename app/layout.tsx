@@ -13,7 +13,7 @@ const inter = Inter({
 
 const siteUrl = "https://seongho-git.github.io"
 const title = `${personalInfo.name} | ${personalInfo.role}, ${personalInfo.university}`
-const description = `${personalInfo.name} is a ${personalInfo.role} at the ${personalInfo.lab}, ${personalInfo.university}, working on compiler optimization for fully homomorphic encryption and deep learning.`
+const description = `${personalInfo.name} is a ${personalInfo.role} at the ${personalInfo.lab}, ${personalInfo.university}, working on compiler optimization for AI inference and privacy-preserving machine learning.`
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

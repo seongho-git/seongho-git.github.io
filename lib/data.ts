@@ -2,7 +2,7 @@
 
 export const personalInfo = {
   name: "Seongho Kim",
-  role: "Ph.D. Candidate",
+  role: "Ph.D. Student",
   // Small uppercase label above the name.
   headline: "Compiler Engineer",
   researchInterestsLine:
@@ -21,7 +21,7 @@ export const personalInfo = {
   orcid: "https://orcid.org/0009-0008-9306-9301",
   cv: "/seongho-cv.pdf",
   about: [
-    "I am a Ph.D. candidate at Yonsei University working on compilers and systems, advised by Prof. Hanjun Kim at the Compiler Research Laboratory (CoreLab). I build MLIR-based compilers that optimize AI inference, including LLMs and privacy-preserving machine learning (PPML), on heterogeneous hardware. I am the lead maintainer of the open-source Hecate compiler.",
+    "I am a Ph.D. student at Yonsei University working on compilers and systems, advised by Prof. Hanjun Kim at the Compiler Research Laboratory (CoreLab). I build MLIR-based compilers that optimize AI inference, including LLMs and privacy-preserving machine learning (PPML), on heterogeneous hardware. I am the lead maintainer of the open-source Hecate compiler.",
   ],
 }
 
@@ -64,7 +64,7 @@ export const publications: { category: string; items: Publication[] }[] = [
         title: "Ciphertext- and Polynomial-Level Optimization for Fully Homomorphic Encryption",
         authors:
           "Seongho Kim, Heelim Choi, Jaemin Kim, Seonyoung Cheon, Dongkwan Kim, Jaeho Lee, Hoyun Youm, Dongyoon Lee, Hanjun Kim, and Yongwoo Lee",
-        venueShort: "IEEE CAL",
+        venueShort: "IEEE CAL 2026",
         venue: "IEEE Computer Architecture Letters",
         date: "October 2026",
         links: [
@@ -76,7 +76,7 @@ export const publications: { category: string; items: Publication[] }[] = [
       {
         title: "Survey and Evaluation of Converging Architecture in LLMs Based on Footsteps of Operations",
         authors: "Seongho Kim, Jihyun Moon, Juntaek Oh, Insu Choi, and Joon-Sung Yang",
-        venueShort: "IEEE OJCS",
+        venueShort: "IEEE OJCS 2025",
         venue: "IEEE Open Journal of the Computer Society, vol. 6, pp. 1214–1226",
         date: "July 2025",
         note: "IF=8.2, Q1 (JCR 2024)",
@@ -156,7 +156,7 @@ export const experience = [
   {
     title: "Undergraduate Research Lead",
     organization: "Design and Architecture for Intelligent Systems Laboratory, Yonsei University",
-    advisor: "Prof. Joon-Sung Yang",
+    advisor: "Prof. Joonsung Yang",
     period: "Mar 2024 – Jun 2024",
     link: "https://doi.org/10.1109/OJCS.2025.3587005",
     bullets: [
@@ -166,7 +166,7 @@ export const experience = [
   {
     title: "Undergraduate Research Intern",
     organization: "Scalable Computer Architecture Laboratory, Seoul National University",
-    advisor: "Prof. Jung Ho Ahn",
+    advisor: "Prof. Jungho Ahn",
     period: "Dec 2023 – Feb 2024",
     bullets: [
       "Analyzed Llama 2 7B inference at the model-architecture and GPU-kernel levels",
@@ -175,7 +175,7 @@ export const experience = [
   {
     title: "Undergraduate Research Intern",
     organization: "Circuit and System Laboratory, Yonsei University",
-    advisor: "Prof. Tae Wook Kim",
+    advisor: "Prof. Taewook Kim",
     period: "Jan 2023 – Jun 2023",
     bullets: ["Designed a pulse generator for an ultra-wideband (UWB) transmitter"],
   },
