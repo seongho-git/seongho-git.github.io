@@ -191,7 +191,7 @@ export const projects = [
   {
     title: "Hecate Compiler",
     period: "Mar 2025 – Present",
-    affiliation: "Lead Maintainer, open-source project · Compiler Research Laboratory (CoreLab), Yonsei University",
+    affiliation: "Lead Maintainer, open-source project · CoreLab",
     link: "https://github.com/corelab-src/hecate-compiler",
     linkLabel: "GitHub",
     bullets: [
@@ -202,7 +202,7 @@ export const projects = [
   {
     title: "Memory-Aware Dynamic Batching for Edge LLM Inference",
     period: "Jul 2024 – Oct 2024",
-    affiliation: "Samsung Computer Engineering Challenge 2024 (SAIT) · Compiler Research Laboratory (CoreLab), Yonsei University",
+    affiliation: "Samsung Computer Engineering Challenge 2024 (SAIT) · CoreLab",
     link: "https://github.com/seongho-git/dynamic_batching_optimization",
     linkLabel: "GitHub",
     bullets: [
