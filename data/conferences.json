@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T14:31:32.807Z",
+  "generatedAt": "2026-12-07T07:32:24.257Z",
   "sources": {
     "heelim": {
       "url": "https://profile.heelim.com/",
@@ -175,7 +175,7 @@
         "postech": "우수"
       },
       "dblp": "conf/cc",
-      "url": "https://conf.researchr.org/home/CC-2027",
+      "url": "https://conf.researchr.org/series/CC",
       "editions": [
         {
           "year": 2026,
@@ -218,6 +218,28 @@
               "deadlineTime": "23:59",
               "timezone": "AoE",
               "deadlineAt": "2026-12-04T11:59:59.000Z"
+            }
+          ]
+        },
+        {
+          "year": 2028,
+          "dateText": null,
+          "startDate": "2028-03-20",
+          "endDate": "2028-03-21",
+          "approximateDate": false,
+          "location": null,
+          "url": "https://conf.researchr.org/series/CC",
+          "cycles": [
+            {
+              "name": null,
+              "abstractDeadline": "2027-12-01",
+              "deadline": "2027-12-03",
+              "notification": "2028-01-15",
+              "estimated": true,
+              "verified": false,
+              "deadlineTime": "23:59",
+              "timezone": "AoE",
+              "deadlineAt": "2027-12-04T11:59:59.000Z"
             }
           ]
         }
@@ -3970,7 +3992,7 @@
         "postech": "우수"
       },
       "dblp": "conf/dsn",
-      "url": "https://dsn2027-berlin.github.io/",
+      "url": "https://dsn.org/",
       "editions": [
         {
           "year": 2026,
@@ -4013,6 +4035,28 @@
               "deadlineTime": "23:59",
               "timezone": "AoE",
               "deadlineAt": "2026-12-03T11:59:59.000Z"
+            }
+          ]
+        },
+        {
+          "year": 2028,
+          "dateText": null,
+          "startDate": "2028-06-22",
+          "endDate": "2028-06-25",
+          "approximateDate": false,
+          "location": null,
+          "url": "https://dsn.org/",
+          "cycles": [
+            {
+              "name": null,
+              "abstractDeadline": "2027-11-25",
+              "deadline": "2027-12-02",
+              "notification": "2028-03-18",
+              "estimated": true,
+              "verified": false,
+              "deadlineTime": "23:59",
+              "timezone": "AoE",
+              "deadlineAt": "2027-12-03T11:59:59.000Z"
             }
           ]
         }
@@ -5491,6 +5535,28 @@
               "deadlineTime": "23:59",
               "timezone": "AoE",
               "deadlineAt": "2026-12-03T11:59:59.000Z"
+            }
+          ]
+        },
+        {
+          "year": 2028,
+          "dateText": null,
+          "startDate": "2028-07-05",
+          "endDate": "2028-07-09",
+          "approximateDate": false,
+          "location": null,
+          "url": null,
+          "cycles": [
+            {
+              "name": null,
+              "abstractDeadline": "2027-11-25",
+              "deadline": "2027-12-02",
+              "notification": "2028-03-18",
+              "estimated": true,
+              "verified": false,
+              "deadlineTime": "23:59",
+              "timezone": "AoE",
+              "deadlineAt": "2027-12-03T11:59:59.000Z"
             }
           ]
         }
@@ -7854,7 +7920,7 @@
         "postech": "우수"
       },
       "dblp": "conf/fse",
-      "url": "https://fse.iacr.org/2027/",
+      "url": "https://www.iacr.org/meetings/fse/",
       "editions": [
         {
           "year": 2025,
@@ -8018,6 +8084,61 @@
               "deadlineTime": "23:59",
               "timezone": "AoE",
               "deadlineAt": "2026-12-02T11:59:59.000Z"
+            }
+          ]
+        },
+        {
+          "year": 2028,
+          "dateText": null,
+          "startDate": "2028-05-24",
+          "endDate": "2028-05-28",
+          "approximateDate": false,
+          "location": null,
+          "url": "https://www.iacr.org/meetings/fse/",
+          "cycles": [
+            {
+              "name": "ToSC 2026/2",
+              "abstractDeadline": null,
+              "deadline": "2027-03-01",
+              "notification": "2027-05-01",
+              "estimated": true,
+              "verified": false,
+              "deadlineTime": "23:59",
+              "timezone": "AoE",
+              "deadlineAt": "2027-03-02T11:59:59.000Z"
+            },
+            {
+              "name": "ToSC 2026/3",
+              "abstractDeadline": null,
+              "deadline": "2027-06-01",
+              "notification": "2027-08-01",
+              "estimated": true,
+              "verified": false,
+              "deadlineTime": "23:59",
+              "timezone": "AoE",
+              "deadlineAt": "2027-06-02T11:59:59.000Z"
+            },
+            {
+              "name": "ToSC 2026/4",
+              "abstractDeadline": null,
+              "deadline": "2027-09-01",
+              "notification": "2027-11-01",
+              "estimated": true,
+              "verified": false,
+              "deadlineTime": "23:59",
+              "timezone": "AoE",
+              "deadlineAt": "2027-09-02T11:59:59.000Z"
+            },
+            {
+              "name": "ToSC 2027/1",
+              "abstractDeadline": null,
+              "deadline": "2027-12-01",
+              "notification": "2028-02-01",
+              "estimated": true,
+              "verified": false,
+              "deadlineTime": "23:59",
+              "timezone": "AoE",
+              "deadlineAt": "2027-12-02T11:59:59.000Z"
             }
           ]
         }
@@ -9024,6 +9145,28 @@
               "deadlineAt": "2026-12-02T11:59:59.000Z"
             }
           ]
+        },
+        {
+          "year": 2028,
+          "dateText": null,
+          "startDate": "2028-05-24",
+          "endDate": "2028-05-27",
+          "approximateDate": false,
+          "location": null,
+          "url": null,
+          "cycles": [
+            {
+              "name": null,
+              "abstractDeadline": "2027-11-24",
+              "deadline": "2027-12-01",
+              "notification": "2028-02-01",
+              "estimated": true,
+              "verified": false,
+              "deadlineTime": "23:59",
+              "timezone": "AoE",
+              "deadlineAt": "2027-12-02T11:59:59.000Z"
+            }
+          ]
         }
       ],
       "source": "ccf-deadlines",
@@ -9424,7 +9567,7 @@
         "postech": "최우수"
       },
       "dblp": "conf/mobisys",
-      "url": "https://www.sigmobile.org/mobisys/2027/",
+      "url": "https://www.sigmobile.org/grav/events/conferences/mobisys",
       "editions": [
         {
           "year": 2025,
@@ -9489,6 +9632,28 @@
               "deadlineTime": "23:59",
               "timezone": "AoE",
               "deadlineAt": "2026-12-05T11:59:59.000Z"
+            }
+          ]
+        },
+        {
+          "year": 2028,
+          "dateText": null,
+          "startDate": "2028-06-21",
+          "endDate": "2028-06-25",
+          "approximateDate": false,
+          "location": null,
+          "url": "https://www.sigmobile.org/grav/events/conferences/mobisys",
+          "cycles": [
+            {
+              "name": null,
+              "abstractDeadline": "2027-11-27",
+              "deadline": "2027-12-04",
+              "notification": "2028-03-06",
+              "estimated": true,
+              "verified": false,
+              "deadlineTime": "23:59",
+              "timezone": "AoE",
+              "deadlineAt": "2027-12-05T11:59:59.000Z"
             }
           ]
         }
