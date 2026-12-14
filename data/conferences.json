@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-07T07:32:24.257Z",
+  "generatedAt": "2026-12-14T13:33:22.110Z",
   "sources": {
     "heelim": {
       "url": "https://profile.heelim.com/",
-      "lastUpdated": "November 27, 2026"
+      "lastUpdated": "December 7, 2026"
     },
     "ccfDeadlines": "https://github.com/ccfddl/ccf-deadlines",
     "tiers": "https://gist.github.com/Pusnow/6eb933355b5cb8d31ef1abcb3c3e1206"
@@ -552,20 +552,10 @@
           "url": "https://www.asplos-conference.org/",
           "cycles": [
             {
-              "name": "Spring",
-              "deadline": "2027-04-15",
+              "name": null,
+              "deadline": "2027-08-13",
               "abstractDeadline": null,
-              "notification": "2027-07-27",
-              "estimated": true,
-              "verified": false,
-              "timezone": null,
-              "deadlineTime": null
-            },
-            {
-              "name": "Summer",
-              "deadline": "2027-09-09",
-              "abstractDeadline": null,
-              "notification": "2027-12-21",
+              "notification": "2027-11-15",
               "estimated": true,
               "verified": false,
               "timezone": null,
@@ -3000,7 +2990,18 @@
           "approximateDate": false,
           "location": "Seattle, WA, USA",
           "url": "https://www.usenix.org/conference/osdi28",
-          "cycles": []
+          "cycles": [
+            {
+              "name": null,
+              "deadline": "2027-12-08",
+              "abstractDeadline": "2027-12-01",
+              "notification": "2028-03-16",
+              "estimated": true,
+              "verified": false,
+              "timezone": null,
+              "deadlineTime": null
+            }
+          ]
         }
       ],
       "source": "heelim",
@@ -3301,21 +3302,21 @@
           "cycles": [
             {
               "name": "Spring",
-              "deadline": "2027-03-17",
+              "deadline": "2027-03-16",
               "abstractDeadline": null,
-              "notification": "2027-06-04",
-              "estimated": true,
-              "verified": false,
+              "notification": "2027-06-03",
+              "estimated": false,
+              "verified": true,
               "timezone": null,
               "deadlineTime": null
             },
             {
               "name": "Fall",
-              "deadline": "2027-09-15",
+              "deadline": "2027-09-07",
               "abstractDeadline": null,
-              "notification": "2027-12-08",
-              "estimated": true,
-              "verified": false,
+              "notification": "2027-12-07",
+              "estimated": false,
+              "verified": true,
               "timezone": null,
               "deadlineTime": null
             }
@@ -5185,7 +5186,7 @@
         "postech": "최우수"
       },
       "dblp": "conf/uss",
-      "url": "https://www.usenix.org/conference/usenixsecurity27",
+      "url": "https://www.usenix.org/conferences/byname/108",
       "editions": [
         {
           "year": 2025,
@@ -5281,6 +5282,37 @@
               "deadlineTime": "23:59",
               "timezone": "AoE",
               "deadlineAt": "2027-01-27T11:59:59.000Z"
+            }
+          ]
+        },
+        {
+          "year": 2028,
+          "dateText": "August 16-18, 2028",
+          "startDate": "2028-08-16",
+          "endDate": "2028-08-18",
+          "approximateDate": false,
+          "location": "Seattle, WA, USA",
+          "url": "https://www.usenix.org/conferences/byname/108",
+          "cycles": [
+            {
+              "name": "Cycle 1",
+              "deadline": "2027-08-25",
+              "abstractDeadline": "2027-08-18",
+              "notification": "2027-12-03",
+              "estimated": true,
+              "verified": false,
+              "timezone": null,
+              "deadlineTime": null
+            },
+            {
+              "name": "Cycle 2",
+              "deadline": "2028-01-26",
+              "abstractDeadline": "2028-01-19",
+              "notification": "2028-05-05",
+              "estimated": true,
+              "verified": false,
+              "timezone": null,
+              "deadlineTime": null
             }
           ]
         }
@@ -5590,7 +5622,7 @@
         "postech": "우수"
       },
       "dblp": "conf/asiaccs",
-      "url": "https://asiaccs2027.cityu.edu.mo/",
+      "url": "https://www.sigsac.org/",
       "editions": [
         {
           "year": 2026,
@@ -5655,6 +5687,39 @@
               "deadlineTime": "23:59",
               "timezone": "AoE",
               "deadlineAt": "2026-12-12T11:59:59.000Z"
+            }
+          ]
+        },
+        {
+          "year": 2028,
+          "dateText": null,
+          "startDate": "2028-07-12",
+          "endDate": "2028-07-16",
+          "approximateDate": false,
+          "location": null,
+          "url": "https://www.sigsac.org/",
+          "cycles": [
+            {
+              "name": "Cycle 1",
+              "abstractDeadline": null,
+              "deadline": "2027-08-21",
+              "notification": "2027-11-13",
+              "estimated": true,
+              "verified": false,
+              "deadlineTime": "23:59",
+              "timezone": "AoE",
+              "deadlineAt": "2027-08-22T11:59:59.000Z"
+            },
+            {
+              "name": "Cycle 2",
+              "abstractDeadline": null,
+              "deadline": "2027-12-11",
+              "notification": "2028-03-31",
+              "estimated": true,
+              "verified": false,
+              "deadlineTime": "23:59",
+              "timezone": "AoE",
+              "deadlineAt": "2027-12-12T11:59:59.000Z"
             }
           ]
         }
@@ -6668,7 +6733,7 @@
         "postech": null
       },
       "dblp": "conf/codaspy",
-      "url": "https://www.codaspy.org/2027/",
+      "url": "https://www.codaspy.org/",
       "editions": [
         {
           "year": 2025,
@@ -6733,6 +6798,28 @@
               "deadlineTime": "23:59",
               "timezone": "AoE",
               "deadlineAt": "2026-12-08T11:59:59.000Z"
+            }
+          ]
+        },
+        {
+          "year": 2028,
+          "dateText": null,
+          "startDate": "2028-06-14",
+          "endDate": "2028-06-17",
+          "approximateDate": false,
+          "location": null,
+          "url": "https://www.codaspy.org/",
+          "cycles": [
+            {
+              "name": null,
+              "abstractDeadline": "2027-11-30",
+              "deadline": "2027-12-07",
+              "notification": "2028-01-25",
+              "estimated": true,
+              "verified": false,
+              "deadlineTime": "23:59",
+              "timezone": "AoE",
+              "deadlineAt": "2027-12-08T11:59:59.000Z"
             }
           ]
         }
@@ -8773,6 +8860,28 @@
               "deadlineTime": "23:59",
               "timezone": "AoE",
               "deadlineAt": "2026-12-08T11:59:59.000Z"
+            }
+          ]
+        },
+        {
+          "year": 2028,
+          "dateText": null,
+          "startDate": "2028-06-05",
+          "endDate": "2028-06-11",
+          "approximateDate": false,
+          "location": null,
+          "url": null,
+          "cycles": [
+            {
+              "name": null,
+              "abstractDeadline": "2027-12-01",
+              "deadline": "2027-12-07",
+              "notification": "2028-03-12",
+              "estimated": true,
+              "verified": false,
+              "deadlineTime": "23:59",
+              "timezone": "AoE",
+              "deadlineAt": "2027-12-08T11:59:59.000Z"
             }
           ]
         }
@@ -11128,11 +11237,11 @@
         },
         {
           "year": 2027,
-          "dateText": "December 9-11, 2027",
-          "startDate": "2027-12-09",
-          "endDate": "2027-12-11",
+          "dateText": "November 30 - December 3, 2027",
+          "startDate": "2027-11-30",
+          "endDate": "2027-12-03",
           "approximateDate": false,
-          "location": null,
+          "location": "Naples, Italy",
           "url": "https://www.rtss.org/",
           "cycles": [
             {
@@ -11415,56 +11524,52 @@
         },
         {
           "year": 2028,
-          "dateText": null,
-          "startDate": null,
-          "endDate": null,
+          "dateText": "June 17-23, 2028",
+          "startDate": "2028-06-17",
+          "endDate": "2028-06-23",
           "approximateDate": false,
           "location": "Seoul, South Korea",
           "url": "https://2028.sigmod.org/",
           "cycles": [
             {
-              "name": "Round 1",
-              "abstractDeadline": "2027-01-10",
+              "name": "Cycle 1",
               "deadline": "2027-01-17",
-              "notification": "2027-04-19",
-              "estimated": true,
-              "verified": false,
-              "deadlineTime": "23:59",
-              "timezone": "AoE",
-              "deadlineAt": "2027-01-18T11:59:59.000Z"
+              "abstractDeadline": "2027-01-10",
+              "notification": "2027-04-25",
+              "estimated": false,
+              "verified": true,
+              "timezone": null,
+              "deadlineTime": null
             },
             {
-              "name": "Round 2",
-              "abstractDeadline": "2027-04-10",
+              "name": "Cycle 2",
               "deadline": "2027-04-17",
-              "notification": "2027-07-19",
-              "estimated": true,
-              "verified": false,
-              "deadlineTime": "23:59",
-              "timezone": "AoE",
-              "deadlineAt": "2027-04-18T11:59:59.000Z"
+              "abstractDeadline": "2027-04-10",
+              "notification": "2027-07-28",
+              "estimated": false,
+              "verified": true,
+              "timezone": null,
+              "deadlineTime": null
             },
             {
-              "name": "Round 3",
-              "abstractDeadline": "2027-07-10",
+              "name": "Cycle 3",
               "deadline": "2027-07-17",
-              "notification": "2027-10-19",
-              "estimated": true,
-              "verified": false,
-              "deadlineTime": "23:59",
-              "timezone": "AoE",
-              "deadlineAt": "2027-07-18T11:59:59.000Z"
+              "abstractDeadline": "2027-07-10",
+              "notification": "2027-10-23",
+              "estimated": false,
+              "verified": true,
+              "timezone": null,
+              "deadlineTime": null
             },
             {
-              "name": "Round 4",
-              "abstractDeadline": "2027-10-10",
+              "name": "Cycle 4",
               "deadline": "2027-10-17",
-              "notification": "2028-01-19",
-              "estimated": true,
-              "verified": false,
-              "deadlineTime": "23:59",
-              "timezone": "AoE",
-              "deadlineAt": "2027-10-18T11:59:59.000Z"
+              "abstractDeadline": "2027-10-10",
+              "notification": "2028-01-23",
+              "estimated": false,
+              "verified": true,
+              "timezone": null,
+              "deadlineTime": null
             }
           ]
         }
